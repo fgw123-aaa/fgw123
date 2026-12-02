@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "fgw123",
+	"upload_source_maps": true,
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "cffk_db",
+			"database_id": "aed81cdb-502a-4a36-bcef-15ab9d16faeb"
+		}
+	]
+}
